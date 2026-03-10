@@ -1,0 +1,105 @@
+/* Reset */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #eef2f7, #dfe9f3);
+  min-height: 100vh;
+}
+
+
+/* Container */
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding-top: 40px;
+}
+
+
+/* Headings */
+
+h2 {
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+h4 {
+  font-weight: 600;
+  color: #34495e;
+}
+
+
+/* Cards */
+
+.card {
+  border-radius: 12px;
+  border: none;
+  background: white;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+
+/* Form Inputs */
+
+.form-control {
+  border-radius: 6px;
+  border: 1px solid #dcdcdc;
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: #3498db;
+}
+
+
+/* Buttons */
+
+.btn {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background-color: #3498db;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #2980b9;
+}
+
+
+/* Table */
+
+.table {
+  margin-bottom: 0;
+}
+
+.table th {
+  font-weight: 600;
+  background-color: #f8f9fa;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+
+/* Search box */
+
+input[type="text"] {
+  max-width: 250px;
+}
+
+
+/* Loader */
+
+.loader {
+  text-align: center;
+  padding: 50px;
+  font-size: 20px;
+  color: #555;
+}
